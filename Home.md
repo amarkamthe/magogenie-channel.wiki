@@ -1,4 +1,4 @@
 Welcome to the magogenie-channel wiki!
 
-Magogenie channel for Kolibri
-python -m ricecooker uploadchannel <%filename.py%> --token=<%content-curator-token%>
+### Magogenie channel for Kolibri
+`python -m ricecooker uploadchannel <%filename.py%> --token=<%content-curator-token%>`
